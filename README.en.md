@@ -2,10 +2,10 @@
 
 > 🇫🇷 The French version comes first: [README.md](README.md). This page is its English translation.
 
-A student at **42 Marseille**, I am looking for an **internship or an apprenticeship as a full-stack or AI developer, from
-April 2027**, around Aix-Marseille. After that, I will prepare the RNCP level 6 qualification "Concepteur développeur de
-solutions informatiques" (software solutions designer and developer, RNCP 39783, **equivalent to a bachelor's degree**). I
-build tools that plug Claude into real software, and I ship them.
+A student at **42 Marseille** and a **full-stack and AI** developer, based in **Aix-en-Provence**. After 42's common core, I
+will prepare the RNCP level 6 qualification "Concepteur développeur de solutions informatiques" (software solutions designer
+and developer, RNCP 39783, **equivalent to a bachelor's degree**). I build tools that plug Claude into real software, and I
+ship them.
 
 <p>
   <a href="https://mateosan.fr"><img src="https://img.shields.io/badge/Portfolio%20and%20CV-mateosan.fr-E2A72E?style=flat-square&labelColor=2A1E17" alt="Portfolio and CV: mateosan.fr"></a>
